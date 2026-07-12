@@ -1,0 +1,551 @@
+/* ── Marketing Goals ───────────────────────────── */
+.goalsList {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 760px;
+}
+
+.goalRow {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 20px 24px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  transition: box-shadow 0.2s ease;
+}
+
+.goalRow:hover {
+  box-shadow: var(--shadow-md);
+}
+
+.goalNum {
+  flex-shrink: 0;
+  font-size: 22px;
+  font-weight: 800;
+  color: color-mix(in srgb, var(--color-primary) 30%, var(--color-border));
+  line-height: 1;
+  padding-top: 2px;
+}
+
+.goalText {
+  font-size: 15px;
+  color: var(--color-text-muted);
+  line-height: 1.65;
+}
+
+/* ── Content Strategy ──────────────────────────── */
+.contentTable {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+.contentTableHeader {
+  display: grid;
+  grid-template-columns: 160px 1fr;
+  gap: 16px;
+  padding: 10px 20px;
+  background: var(--color-surface-hover);
+  border-bottom: 1px solid var(--color-border);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-text-subtle);
+}
+
+.contentRow {
+  display: grid;
+  grid-template-columns: 160px 1fr;
+  gap: 16px;
+  align-items: center;
+  padding: 14px 20px;
+  border-bottom: 1px solid var(--color-border);
+  transition: background 0.15s;
+}
+
+.contentRow:last-child {
+  border-bottom: none;
+}
+
+.contentRow:hover {
+  background: var(--color-surface-hover);
+}
+
+.contentType {
+  display: flex;
+  align-items: center;
+}
+
+.contentObjective {
+  font-size: 14px;
+  color: var(--color-text-muted);
+  line-height: 1.5;
+}
+
+/* ── Content note ──────────────────────────────── */
+.contentNote {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-top: 16px;
+  padding: 14px 18px;
+  background: color-mix(in srgb, var(--color-primary) 5%, var(--color-surface));
+  border: 1px solid color-mix(in srgb, var(--color-primary) 18%, transparent);
+  border-left: 3px solid var(--color-primary);
+  border-radius: var(--radius-md);
+}
+
+.contentNoteIcon {
+  font-size: 16px;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.contentNoteText {
+  font-size: 13px;
+  color: var(--color-text-muted);
+  line-height: 1.65;
+}
+
+/* ── Social Media ──────────────────────────────── */
+.socialGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.socialCard {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.socialPlatform {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.socialHandle {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--color-text-muted);
+  font-family: monospace;
+}
+
+.socialAction {
+  font-size: 14px;
+  color: var(--color-text-muted);
+  line-height: 1.6;
+}
+
+/* ── Alert note ────────────────────────────────── */
+.alertNote {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  margin-top: 20px;
+  padding: 16px 20px;
+  background: var(--color-danger-bg);
+  border: 1px solid color-mix(in srgb, var(--color-danger) 25%, transparent);
+  border-left: 4px solid var(--color-danger);
+  border-radius: var(--radius-md);
+}
+
+.alertNoteIcon {
+  font-size: 20px;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.alertNoteTitle {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--color-danger);
+  margin-bottom: 6px;
+}
+
+.alertNoteText {
+  font-size: 13px;
+  color: var(--color-text-muted);
+  line-height: 1.65;
+}
+
+/* ── SEO ───────────────────────────────────────── */
+.seoList {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  max-width: 760px;
+}
+
+.seoRow {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 16px 20px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-left: 3px solid var(--color-primary-light);
+  border-radius: var(--radius-md);
+}
+
+.seoIcon {
+  font-size: 18px;
+  line-height: 1;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.seoText {
+  font-size: 14px;
+  color: var(--color-text-muted);
+  line-height: 1.65;
+}
+
+/* ── Paid Ads ──────────────────────────────────── */
+.adsList {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  max-width: 760px;
+}
+
+.adsRow {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 16px 20px;
+  background: var(--color-success-bg);
+  border: 1px solid color-mix(in srgb, var(--color-success) 20%, transparent);
+  border-radius: var(--radius-md);
+}
+
+.adsCheck {
+  flex-shrink: 0;
+  width: 22px;
+  height: 22px;
+  background: var(--color-success);
+  color: white;
+  font-size: 12px;
+  font-weight: 700;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 1px;
+}
+
+.adsText {
+  font-size: 14px;
+  color: var(--color-text-muted);
+  line-height: 1.65;
+}
+
+/* ── Conversion ────────────────────────────────── */
+.conversionGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.conversionCard {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.conversionStep {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.conversionNum {
+  font-size: 26px;
+  font-weight: 800;
+  color: color-mix(in srgb, var(--color-primary) 25%, var(--color-border));
+  line-height: 1;
+}
+
+.conversionPhase {
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.conversionDetail {
+  font-size: 14px;
+  color: var(--color-text-muted);
+  line-height: 1.65;
+}
+
+/* ── Reporting ─────────────────────────────────── */
+.reportingGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.reportingCard {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.reportingHeader {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.reportingIcon {
+  font-size: 28px;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.reportingTitle {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--color-text);
+  margin-bottom: 4px;
+}
+
+.reportingSubtitle {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-text-subtle);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.reportingList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.reportingItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 14px;
+  color: var(--color-text-muted);
+  line-height: 1.55;
+}
+
+.reportingDot {
+  flex-shrink: 0;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--color-primary);
+  margin-top: 6px;
+}
+
+/* ── Video Gallery ─────────────────────────────── */
+.videoGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.videoItem {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  transition: box-shadow 0.2s ease;
+}
+
+.videoItem:hover {
+  box-shadow: var(--shadow-md);
+}
+
+.video {
+  width: 100%;
+  aspect-ratio: 9 / 16;
+  object-fit: cover;
+  display: block;
+  background: #000;
+}
+
+.videoLabel {
+  padding: 6px 12px 10px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-text-subtle);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+/* ── Image Gallery ─────────────────────────────── */
+.imageGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.imageItem {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  transition: box-shadow 0.2s ease;
+}
+
+.imageItem:hover {
+  box-shadow: var(--shadow-md);
+}
+
+.image {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  display: block;
+}
+
+/* ── Product Shooting ──────────────────────────── */
+.shootingWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.shootingIntro {
+  max-width: 760px;
+}
+
+.shootingText {
+  font-size: 15px;
+  color: var(--color-text-muted);
+  line-height: 1.75;
+}
+
+.shootingGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.shootingCard {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.shootingCardIcon {
+  font-size: 32px;
+  line-height: 1;
+}
+
+.shootingCardTitle {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--color-text);
+  line-height: 1.3;
+}
+
+.shootingCardText {
+  font-size: 14px;
+  color: var(--color-text-muted);
+  line-height: 1.7;
+  flex: 1;
+}
+
+.shootingBadge {
+  display: inline-flex;
+  align-self: flex-start;
+  padding: 4px 12px;
+  border-radius: 100px;
+  background: var(--color-success-bg);
+  color: var(--color-success);
+  font-size: 12px;
+  font-weight: 700;
+  border: 1px solid color-mix(in srgb, var(--color-success) 25%, transparent);
+}
+
+.shootingNote {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 20px 24px;
+  background: color-mix(in srgb, var(--color-primary) 6%, var(--color-surface));
+  border: 1px solid color-mix(in srgb, var(--color-primary) 20%, transparent);
+  border-radius: var(--radius-md);
+}
+
+.shootingNoteIcon {
+  font-size: 24px;
+  flex-shrink: 0;
+  line-height: 1;
+  margin-top: 2px;
+}
+
+.shootingNoteText {
+  font-size: 14px;
+  color: var(--color-text-muted);
+  line-height: 1.7;
+}
+
+/* ── Responsive ────────────────────────────────── */
+@media (max-width: 1200px) {
+  .videoGrid,
+  .imageGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 900px) {
+  .conversionGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .socialGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .videoGrid,
+  .imageGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .shootingGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .reportingGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .contentTableHeader,
+  .contentRow {
+    grid-template-columns: 130px 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .contentTableHeader {
+    display: none;
+  }
+
+  .contentRow {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+}
